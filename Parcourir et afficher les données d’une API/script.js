@@ -17,3 +17,9 @@ fetch('https://jsonplaceholder.typicode.com/posts?_limit=5')
     container.innerText = "Erreur lors de la récupération des données.";
     console.error(error);
   });
+
+
+
+
+
+  
